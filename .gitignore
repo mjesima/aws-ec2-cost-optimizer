@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.aws/
+pricing_data.json
+reports/*.csv
+cost_detector.py
